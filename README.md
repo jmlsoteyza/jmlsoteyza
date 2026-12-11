@@ -6,10 +6,10 @@
 
 ## Tech Stack
 **Frontend**  
-Next.js · React · JavaScript · Redux
+Next.js · React · JavaScript · TypeScript · Redux
 
 **Styling & Motion**  
-CSS · Tailwind CSS · SCSS · Material UI · Framer Motion · Figma
+CSS · Tailwind CSS · SCSS · Material UI · Framer Motion · Figma · Claude Design
 
 **Services & Tools**  
 Node.js · Firestore · Google Cloud · Supabase
